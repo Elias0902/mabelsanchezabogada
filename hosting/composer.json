@@ -1,0 +1,10 @@
+{
+  "name": "mabel-sanchez/contacto",
+  "description": "Envío autenticado del formulario de la web de Mabel Sánchez",
+  "type": "project",
+  "require": {
+    "php": ">=8.1",
+    "ext-openssl": "*",
+    "phpmailer/phpmailer": "^7.0"
+  }
+}

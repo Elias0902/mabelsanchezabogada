@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#ffffff">
+  <title>Página no encontrada | Mabel Sánchez</title>
+  <base href="https://elias0902.github.io/mabelsanchezabogada/">
+  <script>
+    const base = document.querySelector('base');
+    const project = new URL(base.href);
+    const isLocal = ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname);
+
+    if (location.protocol === 'file:') {
+      base.href = new URL('./', location.href).href;
+    } else if (isLocal && location.pathname.startsWith(project.pathname)) {
+      base.href = project.pathname;
+    } else if (location.origin !== project.origin) {
+      base.href = '/';
+    }
+  </script>
+  <link rel="icon" href="./assets/favicon/favicon.ico" sizes="any">
+  <link rel="icon" href="./assets/favicon/favicon-32x32.png" type="image/png" sizes="32x32">
+  <link rel="stylesheet" href="./assets/css/styles.css">
+  <script defer src="./assets/js/site-config.js"></script>
+  <script defer src="./assets/js/whatsapp.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap ribbon-row">
+      <a class="brand" href="./" data-home-link>
+        <span class="brand-signature" aria-hidden="true"></span>
+        <span class="visually-hidden">Mabel Sánchez · Abogada</span>
+      </a>
+    </div>
+  </header>
+  <main class="wrap section not-found">
+    <h1>Página no encontrada.</h1>
+    <p>Es posible que el enlace haya cambiado. Puedes volver al inicio o ir a la sección de contacto.</p>
+    <div class="actions">
+      <a class="pill" href="./" data-home-link>Volver al inicio</a>
+      <a class="secondary" href="./#contacto" data-home-link>Ir a contacto</a>
+      <a class="pill outline-pill whatsapp-link" href="./#contacto" data-whatsapp data-whatsapp-location="error" hidden>
+        <span class="whatsapp-icon" aria-hidden="true"></span> WhatsApp
+      </a>
+    </div>
+  </main>
+  <script>
+    if (location.protocol === 'file:') {
+      document.querySelectorAll('[data-home-link]').forEach((link) => {
+        link.href = new URL(`./index.html${link.hash}`, document.baseURI).href;
+      });
+    }
+  </script>
+</body>
+</html>

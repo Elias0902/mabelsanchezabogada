@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 94" width="88" height="94" role="img" aria-label="Pórtico cerrado">
+  <title>Pórtico cerrado</title>
+  <path d="M3 5H85V58L44 93 3 58Z M8 12V55.5L44 86.5 80 55.5V12Z" fill="#282F5D" fill-rule="evenodd" />
+  <path d="M18 29 L44 20 L70 29 M35 63 H53 M31 68 H57" stroke-width="3" fill="none" stroke="#282F5D" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M40.5 22.5 H47.5 V60 H40.5 Z" fill="#282F5D" stroke="none" />
+  <path d="M14 46 L23 28 L32 46 M56 46 L65 28 L74 46" stroke-width="2.2" fill="none" stroke="#282F5D" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M13 46 H33 C31 55.7 15 55.7 13 46 Z M55 46 H75 C73 55.7 57 55.7 55 46 Z" fill="#282F5D" stroke="none" />
+</svg>

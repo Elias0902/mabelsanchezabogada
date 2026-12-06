@@ -184,7 +184,7 @@
           message: payload.get('mensaje').trim(),
           _honey: payload.get('website'),
           _subject: 'Nueva solicitud de consulta web | Mabel Sánchez',
-          _template: 'table',
+          _template: 'box',
           _url: publishedSite.href,
         });
       }
